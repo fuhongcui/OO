@@ -1,3 +1,0 @@
-/home/cuifh/workspace/project/OO/build_vscode/CMakeFiles/Main.dir
-/home/cuifh/workspace/project/OO/build_vscode/CMakeFiles/edit_cache.dir
-/home/cuifh/workspace/project/OO/build_vscode/CMakeFiles/rebuild_cache.dir
