@@ -4,3 +4,4 @@
 /bin/Main*
 #QTCreator文件
 CMakeLists.txt.user
+/.*clangd
