@@ -1,0 +1,68 @@
+[
+{
+  "directory": "/home/cuifh/workspace/project/OO/build_vscode",
+  "command": "/usr/bin/g++ -DGLFW_INCLUDE_NONE -DRES_DIR=\\\"/home/cuifh/workspace/project/OO/bin/res\\\" -I/home/cuifh/workspace/project/OO/include -I/home/cuifh/workspace/project/OO/external/glad/include -I/home/cuifh/workspace/project/OO/external/glfw/include -I/home/cuifh/workspace/project/OO/external/stb_image/include -I/home/cuifh/workspace/project/OO/external/glm/include -I/home/cuifh/workspace/project/OO/external/imgui -I/home/cuifh/workspace/project/OO/external/imgui/backends -g -std=gnu++17 -o CMakeFiles/Main.dir/src/main.cpp.o -c /home/cuifh/workspace/project/OO/src/main.cpp",
+  "file": "/home/cuifh/workspace/project/OO/src/main.cpp",
+  "output": "CMakeFiles/Main.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/cuifh/workspace/project/OO/build_vscode",
+  "command": "/usr/bin/g++ -DGLFW_INCLUDE_NONE -DRES_DIR=\\\"/home/cuifh/workspace/project/OO/bin/res\\\" -I/home/cuifh/workspace/project/OO/include -I/home/cuifh/workspace/project/OO/external/glad/include -I/home/cuifh/workspace/project/OO/external/glfw/include -I/home/cuifh/workspace/project/OO/external/stb_image/include -I/home/cuifh/workspace/project/OO/external/glm/include -I/home/cuifh/workspace/project/OO/external/imgui -I/home/cuifh/workspace/project/OO/external/imgui/backends -g -std=gnu++17 -o CMakeFiles/Main.dir/src/renderer.cpp.o -c /home/cuifh/workspace/project/OO/src/renderer.cpp",
+  "file": "/home/cuifh/workspace/project/OO/src/renderer.cpp",
+  "output": "CMakeFiles/Main.dir/src/renderer.cpp.o"
+},
+{
+  "directory": "/home/cuifh/workspace/project/OO/build_vscode",
+  "command": "/usr/bin/g++ -DGLFW_INCLUDE_NONE -DRES_DIR=\\\"/home/cuifh/workspace/project/OO/bin/res\\\" -I/home/cuifh/workspace/project/OO/include -I/home/cuifh/workspace/project/OO/external/glad/include -I/home/cuifh/workspace/project/OO/external/glfw/include -I/home/cuifh/workspace/project/OO/external/stb_image/include -I/home/cuifh/workspace/project/OO/external/glm/include -I/home/cuifh/workspace/project/OO/external/imgui -I/home/cuifh/workspace/project/OO/external/imgui/backends -g -std=gnu++17 -o CMakeFiles/Main.dir/src/scene.cpp.o -c /home/cuifh/workspace/project/OO/src/scene.cpp",
+  "file": "/home/cuifh/workspace/project/OO/src/scene.cpp",
+  "output": "CMakeFiles/Main.dir/src/scene.cpp.o"
+},
+{
+  "directory": "/home/cuifh/workspace/project/OO/build_vscode",
+  "command": "/usr/bin/gcc -DGLFW_INCLUDE_NONE -DRES_DIR=\\\"/home/cuifh/workspace/project/OO/bin/res\\\" -I/home/cuifh/workspace/project/OO/include -I/home/cuifh/workspace/project/OO/external/glad/include -I/home/cuifh/workspace/project/OO/external/glfw/include -I/home/cuifh/workspace/project/OO/external/stb_image/include -I/home/cuifh/workspace/project/OO/external/glm/include -I/home/cuifh/workspace/project/OO/external/imgui -I/home/cuifh/workspace/project/OO/external/imgui/backends -g -o CMakeFiles/Main.dir/external/glad/src/glad.c.o -c /home/cuifh/workspace/project/OO/external/glad/src/glad.c",
+  "file": "/home/cuifh/workspace/project/OO/external/glad/src/glad.c",
+  "output": "CMakeFiles/Main.dir/external/glad/src/glad.c.o"
+},
+{
+  "directory": "/home/cuifh/workspace/project/OO/build_vscode",
+  "command": "/usr/bin/g++ -DGLFW_INCLUDE_NONE -DRES_DIR=\\\"/home/cuifh/workspace/project/OO/bin/res\\\" -I/home/cuifh/workspace/project/OO/include -I/home/cuifh/workspace/project/OO/external/glad/include -I/home/cuifh/workspace/project/OO/external/glfw/include -I/home/cuifh/workspace/project/OO/external/stb_image/include -I/home/cuifh/workspace/project/OO/external/glm/include -I/home/cuifh/workspace/project/OO/external/imgui -I/home/cuifh/workspace/project/OO/external/imgui/backends -g -std=gnu++17 -o CMakeFiles/Main.dir/external/stb_image/src/stb_image.cpp.o -c /home/cuifh/workspace/project/OO/external/stb_image/src/stb_image.cpp",
+  "file": "/home/cuifh/workspace/project/OO/external/stb_image/src/stb_image.cpp",
+  "output": "CMakeFiles/Main.dir/external/stb_image/src/stb_image.cpp.o"
+},
+{
+  "directory": "/home/cuifh/workspace/project/OO/build_vscode",
+  "command": "/usr/bin/g++ -DGLFW_INCLUDE_NONE -DRES_DIR=\\\"/home/cuifh/workspace/project/OO/bin/res\\\" -I/home/cuifh/workspace/project/OO/include -I/home/cuifh/workspace/project/OO/external/glad/include -I/home/cuifh/workspace/project/OO/external/glfw/include -I/home/cuifh/workspace/project/OO/external/stb_image/include -I/home/cuifh/workspace/project/OO/external/glm/include -I/home/cuifh/workspace/project/OO/external/imgui -I/home/cuifh/workspace/project/OO/external/imgui/backends -g -std=gnu++17 -o CMakeFiles/Main.dir/external/imgui/imgui.cpp.o -c /home/cuifh/workspace/project/OO/external/imgui/imgui.cpp",
+  "file": "/home/cuifh/workspace/project/OO/external/imgui/imgui.cpp",
+  "output": "CMakeFiles/Main.dir/external/imgui/imgui.cpp.o"
+},
+{
+  "directory": "/home/cuifh/workspace/project/OO/build_vscode",
+  "command": "/usr/bin/g++ -DGLFW_INCLUDE_NONE -DRES_DIR=\\\"/home/cuifh/workspace/project/OO/bin/res\\\" -I/home/cuifh/workspace/project/OO/include -I/home/cuifh/workspace/project/OO/external/glad/include -I/home/cuifh/workspace/project/OO/external/glfw/include -I/home/cuifh/workspace/project/OO/external/stb_image/include -I/home/cuifh/workspace/project/OO/external/glm/include -I/home/cuifh/workspace/project/OO/external/imgui -I/home/cuifh/workspace/project/OO/external/imgui/backends -g -std=gnu++17 -o CMakeFiles/Main.dir/external/imgui/imgui_draw.cpp.o -c /home/cuifh/workspace/project/OO/external/imgui/imgui_draw.cpp",
+  "file": "/home/cuifh/workspace/project/OO/external/imgui/imgui_draw.cpp",
+  "output": "CMakeFiles/Main.dir/external/imgui/imgui_draw.cpp.o"
+},
+{
+  "directory": "/home/cuifh/workspace/project/OO/build_vscode",
+  "command": "/usr/bin/g++ -DGLFW_INCLUDE_NONE -DRES_DIR=\\\"/home/cuifh/workspace/project/OO/bin/res\\\" -I/home/cuifh/workspace/project/OO/include -I/home/cuifh/workspace/project/OO/external/glad/include -I/home/cuifh/workspace/project/OO/external/glfw/include -I/home/cuifh/workspace/project/OO/external/stb_image/include -I/home/cuifh/workspace/project/OO/external/glm/include -I/home/cuifh/workspace/project/OO/external/imgui -I/home/cuifh/workspace/project/OO/external/imgui/backends -g -std=gnu++17 -o CMakeFiles/Main.dir/external/imgui/imgui_tables.cpp.o -c /home/cuifh/workspace/project/OO/external/imgui/imgui_tables.cpp",
+  "file": "/home/cuifh/workspace/project/OO/external/imgui/imgui_tables.cpp",
+  "output": "CMakeFiles/Main.dir/external/imgui/imgui_tables.cpp.o"
+},
+{
+  "directory": "/home/cuifh/workspace/project/OO/build_vscode",
+  "command": "/usr/bin/g++ -DGLFW_INCLUDE_NONE -DRES_DIR=\\\"/home/cuifh/workspace/project/OO/bin/res\\\" -I/home/cuifh/workspace/project/OO/include -I/home/cuifh/workspace/project/OO/external/glad/include -I/home/cuifh/workspace/project/OO/external/glfw/include -I/home/cuifh/workspace/project/OO/external/stb_image/include -I/home/cuifh/workspace/project/OO/external/glm/include -I/home/cuifh/workspace/project/OO/external/imgui -I/home/cuifh/workspace/project/OO/external/imgui/backends -g -std=gnu++17 -o CMakeFiles/Main.dir/external/imgui/imgui_widgets.cpp.o -c /home/cuifh/workspace/project/OO/external/imgui/imgui_widgets.cpp",
+  "file": "/home/cuifh/workspace/project/OO/external/imgui/imgui_widgets.cpp",
+  "output": "CMakeFiles/Main.dir/external/imgui/imgui_widgets.cpp.o"
+},
+{
+  "directory": "/home/cuifh/workspace/project/OO/build_vscode",
+  "command": "/usr/bin/g++ -DGLFW_INCLUDE_NONE -DRES_DIR=\\\"/home/cuifh/workspace/project/OO/bin/res\\\" -I/home/cuifh/workspace/project/OO/include -I/home/cuifh/workspace/project/OO/external/glad/include -I/home/cuifh/workspace/project/OO/external/glfw/include -I/home/cuifh/workspace/project/OO/external/stb_image/include -I/home/cuifh/workspace/project/OO/external/glm/include -I/home/cuifh/workspace/project/OO/external/imgui -I/home/cuifh/workspace/project/OO/external/imgui/backends -g -std=gnu++17 -o CMakeFiles/Main.dir/external/imgui/backends/imgui_impl_glfw.cpp.o -c /home/cuifh/workspace/project/OO/external/imgui/backends/imgui_impl_glfw.cpp",
+  "file": "/home/cuifh/workspace/project/OO/external/imgui/backends/imgui_impl_glfw.cpp",
+  "output": "CMakeFiles/Main.dir/external/imgui/backends/imgui_impl_glfw.cpp.o"
+},
+{
+  "directory": "/home/cuifh/workspace/project/OO/build_vscode",
+  "command": "/usr/bin/g++ -DGLFW_INCLUDE_NONE -DRES_DIR=\\\"/home/cuifh/workspace/project/OO/bin/res\\\" -I/home/cuifh/workspace/project/OO/include -I/home/cuifh/workspace/project/OO/external/glad/include -I/home/cuifh/workspace/project/OO/external/glfw/include -I/home/cuifh/workspace/project/OO/external/stb_image/include -I/home/cuifh/workspace/project/OO/external/glm/include -I/home/cuifh/workspace/project/OO/external/imgui -I/home/cuifh/workspace/project/OO/external/imgui/backends -g -std=gnu++17 -o CMakeFiles/Main.dir/external/imgui/backends/imgui_impl_opengl3.cpp.o -c /home/cuifh/workspace/project/OO/external/imgui/backends/imgui_impl_opengl3.cpp",
+  "file": "/home/cuifh/workspace/project/OO/external/imgui/backends/imgui_impl_opengl3.cpp",
+  "output": "CMakeFiles/Main.dir/external/imgui/backends/imgui_impl_opengl3.cpp.o"
+}
+]
